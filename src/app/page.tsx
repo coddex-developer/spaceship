@@ -30,7 +30,7 @@ export default function Home() {
           </List>
         </div>
 
-        <Link href="/models">
+        <Link href="/spaceship/1">
           <Button
             variant="contained"
             color="primary"
